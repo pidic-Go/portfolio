@@ -1,0 +1,168 @@
+/* Couleurs utilisée dans le site */
+:root {
+    --fond:        #fdf6f0;
+    --texte:       #3d3a4b;
+    --texte-doux:  #7a7689;
+    --menthe:      #52c089;
+    --menthe-fonce:#0ef78e;
+    --lavande:     #ddd5f3;
+    --lavande-fonce:#7b6da8;
+    --peche:       #f0c1a6;
+    --rose:        #e65c78;
+    --blanc:       #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+main {
+    width: 100%;
+    max-width: 520px;
+}
+
+h1 {
+    text-align: center;
+    font-size: clamp(1.4rem, 5vw, 1.8rem);
+    margin-bottom: 1.5rem;
+}
+
+/* Cartes */
+.carte {
+    border-radius: 16px;
+    padding: 1.8rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 6px 16px rgba(61, 58, 75, 0.08);
+}
+
+.carte-animal  { background-color: var(--menthe); }
+.carte-habitat { background-color: var(--lavande); }
+
+h2 {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+}
+
+label,
+legend {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.etoile {
+    color: #f12256;
+}
+
+/* Liste déroulante */
+select {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.2rem;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color: var(--blanc);
+    color: var(--texte);
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Boutons radio sous forme de pastilles */
+fieldset {
+    border: none;
+    margin-bottom: 1.2rem;
+}
+
+.choix {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.choix label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0.45rem 0.9rem;
+    background-color: var(--blanc);
+    border: 2px solid transparent;
+    border-radius: 999px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.15s;
+}
+
+.choix label:hover {
+    transform: translateY(-1px);
+}
+
+.choix label:has(input:checked) {
+    border-color: var(--lavande-fonce);
+}
+
+.choix input {
+    accent-color: var(--lavande-fonce);
+    cursor: pointer;
+}
+
+/* Boutons */
+button {
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 10px;
+    color: var(--texte);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s, transform 0.15s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+.carte-animal button       { background-color: var(--menthe-fonce); }
+.carte-animal button:hover { background-color: #6bb593; }
+
+.carte-habitat button       { background-color: var(--lavande-fonce); }
+.carte-habitat button:hover { background-color: #9482d6; }
+
+/* Accessibilité : contour visible au clavier */
+select:focus-visible,
+button:focus-visible,
+.choix label:has(input:focus-visible) {
+    outline: 3px solid var(--texte);
+    outline-offset: 2px;
+}
+
+.note {
+    margin-top: 1rem;
+    text-align: right;
+    font-size: 0.8rem;
+    color: var(--texte-doux);
+}
+
+/* Petits écrans */
+@media (max-width: 480px) {
+    body {
+        padding: 1.5rem 0.75rem;
+    }
+
+    .carte {
+        padding: 1.3rem;
+    }
+}

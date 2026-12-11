@@ -1,0 +1,22 @@
+Réalisez la page présentée dans le fichier "resultat.png".
+ 
+Elle contient deux formulaires, l'un sous l'autre :
+ 
+1. Formulaire "Voir un animal sur YouTube"
+   - Une liste déroulante (select) avec 5 animaux : lion, requin, gorille, ours polaire, chameau.
+   - Le choix d'un animal est obligatoire.
+   - Le formulaire envoie l'animal choisi à YouTube dans le paramètre "search_query".
+     Exemple : https://www.youtube.com/results?search_query=lion
+ 
+2. Formulaire "Voir où vivent ces animaux"
+   - Des boutons radio avec 5 habitats : savane, océan, jungle, banquise, désert.
+   - Le choix d'un habitat est obligatoire.
+   - Le formulaire envoie l'habitat choisi à Bing Images dans le paramètre "q".
+     Exemple : https://www.bing.com/images/search?q=savane
+ 
+Reproduisez le style de l'exemple dans un fichier style.css : un design "flat" (sans ombres ni dégradés) avec des couleurs pastel.
+ 
+Indice : regardez à quoi servent les attributs "action", "method" et "name" d'un formulaire.
+ 
+(Pour rappel, vous trouvez toutes les informations sur les formulaires sur w3schools :
+https://www.w3schools.com/html/html_forms.asp)

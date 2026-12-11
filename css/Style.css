@@ -1,0 +1,313 @@
+:root {
+    --fond:          #f6f7fb;
+    --texte:         #1f2430;
+    --texte-doux:    #5b6475;
+    --sombre:        #141b2d;
+    --primaire:      #3b5bdb;
+    --primaire-fonce:#2f49b0;
+    --accent:        #ff7a45;
+    --carte:         #ffffff;
+    --bordure:       #e3e7f1;
+    --rayon:         14px;
+    --ombre:         0 6px 16px rgba(20, 27, 45, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* ---------- En-tête et navigation ---------- */
+header {
+    background-color: var(--sombre);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.entete {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0.8rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+.menu a {
+    display: block;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    color: #cfd6e6;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    
+}
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #fff;
+}
+
+.menu a[aria-current="page"] {
+    background-color: var(--primaire);
+    color: #fff;
+}
+
+/* ---------- Contenu principal ---------- */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 3rem;
+    animation: apparition 0.6s ease both;
+}
+
+@keyframes apparition {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+main section {
+    margin-bottom: 2.5rem;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    line-height: 1.2;
+    margin-bottom: 0.75rem;
+}
+
+h2 {
+    font-size: clamp(1.3rem, 3.5vw, 1.7rem);
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+h4 {
+    font-size: 1rem;
+    margin: 0.9rem 0 0.25rem;
+    color: var(--primaire-fonce);
+}
+
+p + p {
+    margin-top: 0.75rem;
+}
+
+/* ---------- Bloc d'accueil ---------- */
+.hero {
+    background: linear-gradient(135deg, var(--sombre), #25315a);
+    color: #fff;
+    border-radius: var(--rayon);
+    padding: clamp(1.5rem, 5vw, 3rem);
+    box-shadow: var(--ombre);
+}
+
+.hero p {
+    color: #d5dbeb;
+    max-width: 60ch;
+}
+
+/* ---------- Cartes ---------- */
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.carte {
+    background-color: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 1.25rem;
+    box-shadow: var(--ombre);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(20, 27, 45, 0.14);
+}
+
+.carte p {
+    color: var(--texte-doux);
+    margin-bottom: 0.75rem;
+}
+
+.carte a {
+    color: var(--primaire-fonce);
+    font-weight: 700;
+}
+
+/* ---------- Projets ---------- */
+.projet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 1.5rem;
+    align-items: center;
+    background-color: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon);
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--ombre);
+}
+
+.projet img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.projet:hover img {
+    transform: scale(1.02);
+}
+
+.projet-texte p {
+    color: var(--texte-doux);
+}
+
+.bouton {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 10px;
+    background-color: var(--primaire);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.bouton:hover {
+    background-color: var(--primaire-fonce);
+    transform: translateY(-2px);
+}
+
+/* ---------- Compétences ---------- */
+.etiquettes {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.etiquettes li {
+    background-color: #eef1fb;
+    color: var(--primaire-fonce);
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.liste-simple {
+    list-style: none;
+}
+
+.liste-simple li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--bordure);
+}
+
+.liste-simple li:last-child {
+    border-bottom: none;
+}
+
+/* ---------- Pied de page ---------- */
+footer {
+    background-color: var(--sombre);
+    color: #cfd6e6;
+    text-align: center;
+    padding: 1.25rem;
+    font-size: 0.9rem;
+}
+
+/* ---------- Tablette et petits écrans ---------- */
+@media (max-width: 800px) {
+    .projet {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* En dessous de 400 px : le menu passe à la verticale */
+@media (max-width: 400px) {
+    header {
+        position: static;
+    }
+
+    .entete {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .menu ul {
+        flex-direction: column;
+    }
+
+    .menu a {
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    main {
+        padding: 1.25rem 1rem 2rem;
+    }
+}
+
+/* Respect des préférences d'accessibilité */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

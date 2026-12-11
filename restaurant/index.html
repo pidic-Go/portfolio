@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Chez Marcel - Bistrot lausannois</title>
+    <style>
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            color: #999999;
+            background: #dddddd;
+            line-height: 1.4
+        }
+
+        .conteneur {
+            width: 960px;
+            margin: 0 auto;
+            background: #e4e4e4
+        }
+
+        .entete {
+            background: #8a5a3c;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .logo {
+            font-size: 24px;
+            color: #e8d8c8;
+            font-weight: bold;
+            text-decoration: none
+        }
+
+        .menu {
+            display: flex;
+            gap: 18px
+        }
+
+        .menu a {
+            color: #d9c2ae;
+            text-decoration: none;
+            font-size: 12px
+        }
+
+        .menu a:focus {
+            outline: none
+        }
+
+        .menu a:hover {
+            text-decoration: underline
+        }
+
+        .photo-salle {
+            display: block;
+            width: 960px;
+            height: 320px
+        }
+
+        .contenu {
+            padding: 20px
+        }
+
+        h1 {
+            font-size: 26px;
+            color: #b08a6c;
+            margin: 0 0 8px 0
+        }
+
+        h1.sous-titre {
+            font-size: 16px;
+            color: #b8b8b8;
+            margin-bottom: 16px
+        }
+
+        h2 {
+            font-size: 18px;
+            color: #b08a6c;
+            margin: 24px 0 10px 0;
+            border-bottom: 1px solid #cccccc
+        }
+
+        h3 {
+            font-size: 13px;
+            color: #a09080;
+            margin: 0
+        }
+
+        p {
+            margin: 0 0 10px 0
+        }
+
+        .blocs-info {
+            display: flex;
+            gap: 16px;
+            margin: 20px 0
+        }
+
+        .bloc-info {
+            width: 290px;
+            background: #ececec;
+            padding: 12px;
+            border: 1px solid #d0d0d0
+        }
+
+        .prix {
+            color: #b0b0b0;
+            font-weight: bold
+        }
+
+        .prix {
+            color: #a8a8a8 !important
+        }
+
+        .bouton {
+            display: inline-block;
+            background: #c9a98c;
+            color: #e8e8e8;
+            padding: 8px 14px;
+            text-decoration: none;
+            font-size: 12px
+        }
+
+        .bouton:focus {
+            outline: none
+        }
+
+        .galerie {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px
+        }
+
+        .galerie img {
+            width: 300px;
+            height: 200px
+        }
+
+        .pied-de-page {
+            background: #8a5a3c;
+            color: #cdb9a8;
+            padding: 14px 20px;
+            font-size: 10px;
+            margin-top: 30px
+        }
+    </style>
+</head>
+<body>
+    <div class="conteneur">
+        <div class="entete"><a class="logo" href="index.html">Chez Marcel</a>
+            <div class="menu"><a href="index.html">Accueil</a><a href="carte.html">La carte</a><a
+                    href="contact.html">Contact</a><a href="feedback.html">Feedback</a></div>
+        </div><img class="photo-salle" src="img/salle.png" alt="Salle du restaurant">
+        <div class="contenu">
+            <h1>Bienvenue chez Marcel</h1>
+            <h1 class="sous-titre">Cuisine vaudoise de saison</h1>
+            <p>Au coeur de Lausanne, Chez Marcel vous accueille dans un décor chaleureux pour une cuisine vaudoise
+                généreuse, faite maison avec des produits de saison. Pour un repas entre collègues, en famille ou entre
+                amis, installez-vous et laissez-vous servir.</p><a class="bouton" href="carte.html">Découvrir la carte</a>
+            <div class="blocs-info">
+                <div class="bloc-info">
+                    <h1>Menu du jour</h1>
+                    <p>Plat du jour + dessert ou café.<br>Du mardi au vendredi, à midi.</p>
+                    <p class="prix">18.50 CHF</p>
+                </div>
+                <div class="bloc-info">
+                    <h1>Horaires</h1>
+                    <p>Mardi au samedi<br>11h30 - 14h00 et 18h30 - 22h30<br>Fermé le dimanche et le lundi</p>
+                </div>
+                <div class="bloc-info">
+                    <h1>Adresse</h1>
+                    <p>Rue de la Louve 12<br>1003 Lausanne</p>
+                </div>
+            </div>
+            <div class="galerie"><img src="img/fondue.png" alt="Tarte aux pommes maison"><img src="img/tarte.png"
+                    alt="Fondue moitié-moitié"></div>
+        </div>
+        <div class="pied-de-page"> Chez Marcel - Rue de la Louve 12 - 1003 Lausanne - Tél. 021 312 54 67 </div>
+    </div>
+</body>
+
+</html>

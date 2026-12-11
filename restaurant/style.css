@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #666666;
+    background: #c9b9b9;
+    line-height: 1.4
+}
+
+.conteneur {
+    width: 960px;
+    margin: 0 auto;
+    background: #ac9292
+}
+
+.entete {
+    background: #53311c;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.logo {
+    font-size: 24px;
+    color: #ecccab;
+    font-weight: bold;
+    text-decoration: none
+}
+
+.menu {
+    display: flex;
+    gap: 18px
+}
+
+.menu a {
+    color: #fdcea4;
+    text-decoration: none;
+    font-size: 12px
+}
+
+.menu a:focus {
+    outline: none
+}
+
+.menu a:hover {
+    text-decoration: underline
+}
+
+.photo-salle {
+    display: block;
+    width: 960px;
+    height: 320px
+}
+
+.contenu {
+    padding: 20px
+}
+
+h1 {
+    font-size: 26px;
+    color: #9b6e4c;
+    margin: 0 0 8px 0
+}
+
+h1.sous-titre {
+    font-size: 16px;
+    color: #927272;
+    margin-bottom: 16px
+}
+
+h2 {
+    font-size: 18px;
+    color: #836752;
+    margin: 24px 0 10px 0;
+    border-bottom: 1px solid #cccccc
+}
+
+h3 {
+    font-size: 13px;
+    color: #a58463;
+    margin: 0
+}
+
+p {
+    margin: 0 0 10px 0
+}
+
+.blocs-info {
+    display: flex;
+    gap: 16px;
+    margin: 20px 0
+}
+
+.bloc-info {
+    width: 290px;
+    background: #a3a3a3;
+    padding: 12px;
+    border: 1px solid #868686
+}
+
+.prix {
+    color: #6d6c6c;
+    font-weight: bold
+}
+
+.prix {
+    color: #5e5d5d !important
+}
+
+.bouton {
+    display: inline-block;
+    background: #746151;
+    color: #b9b6b6;
+    padding: 8px 14px;
+    text-decoration: none;
+    font-size: 12px
+}
+
+.bouton:focus {
+    outline: none
+}
+
+.galerie {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px
+}
+
+.galerie img {
+    width: 300px;
+    height: 200px
+}
+
+.plat {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #7e7d7d
+}
+
+.details-plat {
+    width: 700px
+}
+
+.description {
+    color: #757474;
+    margin: 2px 0 4px 0
+}
+
+.prix-plat {
+    font-weight: bold;
+    color: #807e7e
+}
+
+.allergenes {
+    display: flex;
+    gap: 4px
+}
+
+.badge {
+    display: inline-block;
+    min-width: 18px;
+    padding: 1px 4px;
+    font-size: 9px;
+    text-align: center;
+    background: #ccb7a2;
+    color: #a78967;
+    border-radius: 8px
+}
+
+.encadre {
+    background: #bebebe;
+    border-left: 4px solid #886d54;
+    padding: 10px 12px;
+    margin: 12px 0
+}
+
+.legende {
+    font-size: 9px;
+    color: #757575
+}
+
+.pied-de-page {
+    background: #5e3821;
+    color: #99806a;
+    padding: 14px 20px;
+    font-size: 10px;
+    margin-top: 30px
+}
